@@ -123,20 +123,20 @@ Below are the different payloads received by the resource
 ```
 ### send as an Infrastructure Provider
 To continue a chain as an Infrastructure provider, a request POST is made on the endpoint `https://your-connector-url/node/communicate/resume` with the following payload
-```jsonc
+```json
 {
     "chainId": "@supervisor:67f66a90cc0846cc99ab840a-1744205299444-b236cf81",//x-ptx-service-chain-id header
     "targetId": "https://staging.visionstrust.com/v1/catalog/infrastructureservices/67f669b57b3045a9bb30e240", //x-ptx-target-id header
-    "data": "your data"//object, array or string,
+    "data": "your data" //object, array or string,
     "params": {
         "test": "params" //any number of key value pair
     }
 }
 ```
 ### send as a pre provider
-```jsonc
+```json
 {
-  "data": "your data"//object, array or string,
+  "data": "your data" //object, array or string,
   "params": {
     "test": "params" //any number of key value pair
   }
